@@ -3,6 +3,7 @@
 
 ## Tools
 
+[LobbyClip](https://www.lobbyclip.com/) — Turns two photos of friends, couples or pets into short Hotel Lobby-style AI duo videos.
 VoiceForms — [AI Voice Forms](https://voiceforms.anvevoice.app) that get **85% completion rates**. Drop-in replacement for traditional forms. Respondents speak instead of type — 3x faster, higher quality data. Free tier available. Embed with one line of code. ([GitHub](https://github.com/ANVEAI/lyrical-engine-hub))
 
 ## Contributing
